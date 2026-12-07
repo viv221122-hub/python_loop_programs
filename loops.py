@@ -74,6 +74,7 @@ for i in range(2, 101, 2):
     total += i
 print("Sum of even numbers =", total)
 
+
 print("\n--------------------")
 
 # 9. Pyramid pattern

@@ -1,4 +1,4 @@
-
+print ("exception_handling_programs.py STARTED")
 # ==========================================
 # PYTHON EXCEPTION HANDLING PROGRAMS
 # ==========================================
